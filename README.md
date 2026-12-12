@@ -62,3 +62,22 @@ pip3 install -r requirements.txt
    ```bash
    python3 benchmark.py
    ```
+
+## Expected Output
+
+### 1. `python3 main.py`
+Prints the machine-wise job allocations, final loads, makespan (`9`), execution time, and operation counts for both **List-Based** (`15` ops) and **Min-Heap** (`15` ops), ending with `Makespan Match: True (List=9, Heap=9)`.
+
+### 2. `python3 tests.py`
+Runs all 8 unit tests (7 edge-case scenarios + brute-force optimal oracle) and outputs:
+```text
+Ran 8 tests in 0.001s
+
+OK
+```
+
+### 3. `python3 benchmark.py`
+Runs 12 `(m, n)` configurations (5 trials each), prints the comparison table (showing up to `27.88x` speedup for Min-Heap at `m=500, n=1000`), and saves:
+- `results/benchmark.csv`
+- `results/graph.png`
+
