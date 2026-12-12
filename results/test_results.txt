@@ -1,0 +1,21 @@
+test_1_fewer_jobs_than_machines (__main__.TestSchedulers.test_1_fewer_jobs_than_machines)
+Scenario 1: Fewer jobs than machines. ... ok
+test_2_identical_job_durations (__main__.TestSchedulers.test_2_identical_job_durations)
+Scenario 2: Identical job durations. ... ok
+test_3_one_very_long_job (__main__.TestSchedulers.test_3_one_very_long_job)
+Scenario 3: One very long job dominates makespan. ... ok
+test_4_random_job_orders (__main__.TestSchedulers.test_4_random_job_orders)
+Scenario 4: Random job orders produce consistent results between algorithms. ... ok
+test_5_one_machine (__main__.TestSchedulers.test_5_one_machine)
+Scenario 5: Single machine receives all jobs. ... ok
+test_6_empty_job_list (__main__.TestSchedulers.test_6_empty_job_list)
+Scenario 6: Empty job list raises ValueError. ... ok
+test_7_invalid_inputs (__main__.TestSchedulers.test_7_invalid_inputs)
+Scenario 7: Invalid inputs raise appropriate exceptions. ... ok
+test_8_brute_force_oracle_comparison (__main__.TestSchedulers.test_8_brute_force_oracle_comparison)
+Compare greedy schedulers against brute-force optimal oracle. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
